@@ -1,0 +1,39 @@
+test_audit_duplicate_event_rejected (test_executionproof.ExecutionProofTests.test_audit_duplicate_event_rejected) ... ok
+test_audit_redacts_token_and_hash_chains (test_executionproof.ExecutionProofTests.test_audit_redacts_token_and_hash_chains) ... ok
+test_authority_chain_requires_three_distinct_roles (test_executionproof.ExecutionProofTests.test_authority_chain_requires_three_distinct_roles) ... ok
+test_boundary_attestation_passes_synthetic_only (test_executionproof.ExecutionProofTests.test_boundary_attestation_passes_synthetic_only) ... ok
+test_boundary_forgery_rejected (test_executionproof.ExecutionProofTests.test_boundary_forgery_rejected) ... ok
+test_boundary_request_substitution_rejected (test_executionproof.ExecutionProofTests.test_boundary_request_substitution_rejected) ... ok
+test_boundary_scope_escalation_rejected (test_executionproof.ExecutionProofTests.test_boundary_scope_escalation_rejected) ... ok
+test_cli_live_verdict_blocks (test_executionproof.ExecutionProofTests.test_cli_live_verdict_blocks) ... ok
+test_decision_digest_and_disabled_invariant (test_executionproof.ExecutionProofTests.test_decision_digest_and_disabled_invariant) ... ok
+test_empty_scope_rejected (test_executionproof.ExecutionProofTests.test_empty_scope_rejected) ... ok
+test_fuzz_request_schema_mutations_fail_closed (test_executionproof.ExecutionProofTests.test_fuzz_request_schema_mutations_fail_closed) ... ok
+test_live_integration_manifests_and_evidence_read_only (test_executionproof.ExecutionProofTests.test_live_integration_manifests_and_evidence_read_only) ... ok
+test_live_verdict_block_and_execution_disabled (test_executionproof.ExecutionProofTests.test_live_verdict_block_and_execution_disabled) ... ok
+test_missing_authority_receipts_blocks (test_executionproof.ExecutionProofTests.test_missing_authority_receipts_blocks) ... ok
+test_missing_external_stop_clear_attestation_blocks (test_executionproof.ExecutionProofTests.test_missing_external_stop_clear_attestation_blocks) ... ok
+test_non_dry_run_request_rejected (test_executionproof.ExecutionProofTests.test_non_dry_run_request_rejected) ... ok
+test_policy_pin_version_mismatch_blocks (test_executionproof.ExecutionProofTests.test_policy_pin_version_mismatch_blocks) ... ok
+test_post_execution_schema_is_synthetic_and_no_action (test_executionproof.ExecutionProofTests.test_post_execution_schema_is_synthetic_and_no_action) ... ok
+test_pre_execution_proof_passes_test_fixture_only (test_executionproof.ExecutionProofTests.test_pre_execution_proof_passes_test_fixture_only) ... ok
+test_preconditions_require_four_upstream_allow (test_executionproof.ExecutionProofTests.test_preconditions_require_four_upstream_allow) ... ok
+test_request_expiry_rejected (test_executionproof.ExecutionProofTests.test_request_expiry_rejected) ... ok
+test_request_parameter_digest_tamper_rejected (test_executionproof.ExecutionProofTests.test_request_parameter_digest_tamper_rejected) ... ok
+test_request_schema_and_digest_pass (test_executionproof.ExecutionProofTests.test_request_schema_and_digest_pass) ... ok
+test_stop_abort_propagates_through_nested_record (test_executionproof.ExecutionProofTests.test_stop_abort_propagates_through_nested_record) ... ok
+test_stop_active_blocks (test_executionproof.ExecutionProofTests.test_stop_active_blocks) ... ok
+test_toctou_evidence_change_rejected (test_executionproof.ExecutionProofTests.test_toctou_evidence_change_rejected) ... ok
+test_toctou_same_snapshot_passes_but_no_execution (test_executionproof.ExecutionProofTests.test_toctou_same_snapshot_passes_but_no_execution) ... ok
+test_token_decision_expiry_rejected (test_executionproof.ExecutionProofTests.test_token_decision_expiry_rejected) ... ok
+test_token_decision_is_non_bearer_and_non_executable (test_executionproof.ExecutionProofTests.test_token_decision_is_non_bearer_and_non_executable) ... ok
+test_token_decision_replay_rejected (test_executionproof.ExecutionProofTests.test_token_decision_replay_rejected) ... ok
+test_token_ledger_hash_only_and_replay_protection (test_executionproof.ExecutionProofTests.test_token_ledger_hash_only_and_replay_protection) ... ok
+test_token_parameter_substitution_rejected (test_executionproof.ExecutionProofTests.test_token_parameter_substitution_rejected) ... ok
+test_unpinned_policy_blocks (test_executionproof.ExecutionProofTests.test_unpinned_policy_blocks) ... ok
+test_wrong_authority_role_sequence_blocks (test_executionproof.ExecutionProofTests.test_wrong_authority_role_sequence_blocks) ... ok
+
+----------------------------------------------------------------------
+Ran 34 tests in 0.333s
+
+OK

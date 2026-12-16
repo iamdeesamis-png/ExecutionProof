@@ -1,0 +1,16 @@
+{
+  "action": "inspect",
+  "expires_at": "2026-12-16T12:10:00Z",
+  "issued_at": "2026-12-16T12:00:00Z",
+  "mode": "DRY_RUN",
+  "parameters_sha256": "ba1a7e537c8bc15b85ea0f610b0ab7692b2257f66be727988128b32e9ea3d7d9",
+  "policy_version": 1,
+  "request_id": "synthetic-request-1",
+  "request_sha256": "f0efc2ce4be4eea6e0beb81987b39aa0a1093de04dad7815feca2c93d2f32b5b",
+  "schema": "ExecutionRequest/1",
+  "scope": [
+    "read:evidence",
+    "verify:digest"
+  ],
+  "target": "local-evidence"
+}

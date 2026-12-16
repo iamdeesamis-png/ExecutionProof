@@ -1,0 +1,19 @@
+{
+  "attestation_id": "synthetic-boundary-1",
+  "attestation_sha256": "075bfab382c175ddd9fed263ed928039ca98c997d1e5d432c7f0f348ff2e42c6",
+  "attestation_source": "SYNTHETIC_FIXTURE_ONLY",
+  "dry_run": true,
+  "expires_at": "2026-12-16T12:05:00Z",
+  "filesystem_read_only": true,
+  "isolation": "SYNTHETIC_SANDBOX",
+  "issued_at": "2026-12-16T12:00:00Z",
+  "least_privilege": true,
+  "network_disabled": true,
+  "request_sha256": "f0efc2ce4be4eea6e0beb81987b39aa0a1093de04dad7815feca2c93d2f32b5b",
+  "sandbox_claim": "SYNTHETIC_ONLY_NOT_VERIFIED_ISOLATION",
+  "schema": "ExecutionBoundaryAttestation/1",
+  "scope": [
+    "read:evidence",
+    "verify:digest"
+  ]
+}

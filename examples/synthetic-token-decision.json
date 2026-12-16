@@ -1,0 +1,14 @@
+{
+  "consumable": false,
+  "execution_capability_created": false,
+  "execution_permitted": false,
+  "expires_at": "2026-12-16T12:01:00Z",
+  "issued_at": "2026-12-16T12:00:00Z",
+  "proof_sha256": "9983606f3ae26e419f7d95cdc601631eca7cee32054359de5ca19999b56d6cf1",
+  "request_sha256": "f0efc2ce4be4eea6e0beb81987b39aa0a1093de04dad7815feca2c93d2f32b5b",
+  "schema": "SyntheticExecutionTokenDecision/1",
+  "single_use": true,
+  "token_decision_sha256": "30d37ef74b5bd4f14121e2bed8e8f4a9ea44eb16366939c9826ca37b9104c25d",
+  "token_id_sha256": "933ec905760e88bdb7569f014057820940e8177c7d5f1de8c03cd11d3c637faa",
+  "token_model": "NON_BEARER_SYNTHETIC_DECISION_RECORD_ONLY"
+}

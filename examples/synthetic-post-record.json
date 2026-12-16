@@ -1,0 +1,16 @@
+{
+  "action_performed": false,
+  "execution_capability_created": false,
+  "execution_permitted": false,
+  "mode": "SIMULATED_ONLY",
+  "observed_at": "2026-12-16T12:00:30Z",
+  "post_record_sha256": "881c4d28d2d26633acce32c40a6a8d03de5d36869161d98b94beb61578a59f18",
+  "record_id": "synthetic-post-a3c475241fca2cac",
+  "request_sha256": "f0efc2ce4be4eea6e0beb81987b39aa0a1093de04dad7815feca2c93d2f32b5b",
+  "schema": "SyntheticPostExecutionRecord/1",
+  "token_decision_sha256": "30d37ef74b5bd4f14121e2bed8e8f4a9ea44eb16366939c9826ca37b9104c25d",
+  "verification": {
+    "actual_action": "NOT_PERFORMED",
+    "simulated_check": "PASS"
+  }
+}
